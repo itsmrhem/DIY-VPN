@@ -1,0 +1,1 @@
+This repo will provide scripts to setup Self-hosted VPN on self-hosted server on major cloud platforms. 
