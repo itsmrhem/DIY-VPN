@@ -1,1 +1,3 @@
-This repo will provide scripts to setup Self-hosted VPN on self-hosted server on major cloud platforms. 
+# DIY-VPN
+
+Today, it's so easy for companies to flag if you're using a VPN or not. This project provides a P2P way to evade that. Most residential IP's are not flagged as VPN or hosting. Directly connecting to peer networking, even if encrypted is not optimal for a privacy standpoint since the host network could log the source IP address. This log could potentially be reconciled with the public IP address to figure out the internet activity of the user. To prevent this, we adopt a 2 hop connection, the first one would be from your device to our server and our server then connects with a peer network (to get around being flagged as a VPN).
